@@ -33,10 +33,10 @@ LOCAL_MODULE_TAGS := optional
 LOCAL_SDK_VERSION := current
 
 LOCAL_STATIC_JAVA_LIBRARIES := \
+	jetty-slf4j-api \
+	jetty-slf4j-jdk14 \
 	jetty-util \
-	servlet-api \
-	slf4j-api \
-	slf4j-jdk14
+	servlet-api
 
 include $(BUILD_STATIC_JAVA_LIBRARY)
 
@@ -47,9 +47,9 @@ include $(BUILD_STATIC_JAVA_LIBRARY)
 include $(CLEAR_VARS)
 
 LOCAL_PREBUILT_STATIC_JAVA_LIBRARIES := \
-	servlet-api:lib/javax.servlet-3.0.0.v201112011016.jar \
-	slf4j-api:lib/slf4j-api-1.6.1.jar \
-	slf4j-jdk14:lib/slf4j-jdk14-1.6.1.jar \
+	jetty-slf4j-api:lib/slf4j-api-1.6.1.jar \
+	jetty-slf4j-jdk14:lib/slf4j-jdk14-1.6.1.jar \
+	servlet-api:lib/javax.servlet-3.0.0.v201112011016.jar
 
 include $(BUILD_MULTI_PREBUILT)
 
